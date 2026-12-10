@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Three keldrin skills: tokenized-stock-check, dividend-watch and verify-nav. All free.">
+<rect width="1200" height="300" fill="#111111"/>
+<rect x="80" y="48" width="331" height="204" rx="16" fill="#1B1B1E" stroke="#2E2E34" stroke-width="2"/>
+<text x="108" y="92" font-family="JetBrains Mono, Menlo, monospace" font-size="14" fill="#8A8A94">01</text>
+<text x="108" y="134" font-family="JetBrains Mono, Menlo, monospace" font-size="21" font-weight="700" fill="#ffffff">tokenized-stock-check</text>
+<text x="108" y="172" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#C9CBD6">Asset Check by ticker: every</text>
+<text x="108" y="196" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#C9CBD6">check that isn't a pass, with proof.</text>
+<rect x="108" y="214" width="58" height="24" rx="6" fill="#0000FF"/><text x="137" y="231" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff">FREE</text>
+<rect x="435" y="48" width="331" height="204" rx="16" fill="#1B1B1E" stroke="#2E2E34" stroke-width="2"/>
+<text x="463" y="92" font-family="JetBrains Mono, Menlo, monospace" font-size="14" fill="#8A8A94">02</text>
+<text x="463" y="134" font-family="JetBrains Mono, Menlo, monospace" font-size="21" font-weight="700" fill="#ffffff">dividend-watch</text>
+<text x="463" y="172" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#C9CBD6">Dividends, splits and</text>
+<text x="463" y="196" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#C9CBD6">multipliers, with SEC quotes.</text>
+<rect x="463" y="214" width="58" height="24" rx="6" fill="#0000FF"/><text x="492" y="231" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff">FREE</text>
+<rect x="789" y="48" width="331" height="204" rx="16" fill="#1B1B1E" stroke="#2E2E34" stroke-width="2"/>
+<text x="817" y="92" font-family="JetBrains Mono, Menlo, monospace" font-size="14" fill="#8A8A94">03</text>
+<text x="817" y="134" font-family="JetBrains Mono, Menlo, monospace" font-size="21" font-weight="700" fill="#ffffff">verify-nav</text>
+<text x="817" y="172" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#C9CBD6">Re-read keldrin's NAV rounds</text>
+<text x="817" y="196" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#C9CBD6">on chain yourself. Trust nothing.</text>
+<rect x="817" y="214" width="58" height="24" rx="6" fill="#0000FF"/><text x="846" y="231" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff">FREE</text>
+</svg>

@@ -71,7 +71,7 @@ All observed on 2026-12-10 against the live API.
 | When the user wants | Skill |
 |---|---|
 | To check a tokenized stock before acting on it | `tokenized-stock-check` |
-| To re-check keldrin's NAV numbers on chain themselves | `verify-nav` (planned) |
+| To re-check keldrin's NAV numbers on chain themselves | `verify-nav` |
 | How a stock is used as a pair asset on launch platforms | `stock-pair-adoption` (planned) |
 
 ## Report the bill

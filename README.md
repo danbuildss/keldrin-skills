@@ -1,8 +1,29 @@
-# keldrin skills
+<p align="center">
+  <img src="docs/assets/hero.svg" alt="keldrin skills: one task each, install in one line. Agent skills for tokenized stocks on Base, built on keldrin's free API and MCP." width="100%">
+</p>
 
-Installable agent skills for [keldrin](https://usekeldrin.co), the verified record for tokenized stocks on Base. Each skill is one task, built on keldrin's free API and MCP, with a real test run in `verify/`.
+<p align="center">
+  <a href="https://usekeldrin.co">usekeldrin.co</a> ·
+  <a href="https://usekeldrin.co/products">Products</a> ·
+  <a href="https://usekeldrin.co/docs">Docs</a> ·
+  <a href="https://usekeldrin.co/skill.md">Agent guide</a> ·
+  <a href="https://github.com/danbuildss/Keldrin">Main repo</a>
+</p>
 
-Built on the open [agent-skills](https://agentskills.io) format; works with Claude Code and other agents that read skills.
+<div align="center">
+
+[![Skills](https://img.shields.io/badge/skills-3-0000FF?style=flat-square&labelColor=111111)](#skills)
+[![Cost](https://img.shields.io/badge/cost-free-0000FF?style=flat-square&labelColor=111111)](#rules-every-skill-follows)
+[![Format](https://img.shields.io/badge/format-agent--skills-0000FF?style=flat-square&labelColor=111111)](https://agentskills.io)
+[![License](https://img.shields.io/badge/license-MIT-0000FF?style=flat-square&labelColor=111111)](LICENSE)
+
+</div>
+
+Installable agent skills for [keldrin](https://usekeldrin.co), the verified record for tokenized stocks on Base. Each skill is one task, built on keldrin's free API and MCP, with a real test run in `verify/`. Works with Claude Code and other agents that read skills.
+
+<p align="center">
+  <img src="docs/assets/skills.svg" alt="Three skills: tokenized-stock-check, dividend-watch and verify-nav. All free." width="100%">
+</p>
 
 ## Skills
 
@@ -10,8 +31,9 @@ Built on the open [agent-skills](https://agentskills.io) format; works with Clau
 |---|---|---|---|
 | [`tokenized-stock-check`](skills/tokenized-stock-check/) | Runs keldrin's Asset Check on a tokenized stock by ticker or contract and reports every check that is not a pass, with evidence. Never a "safe to trade" verdict. | Free | `npx skills add danbuildss/keldrin-skills -s tokenized-stock-check` |
 | [`dividend-watch`](skills/dividend-watch/) | Upcoming and recent dividends, splits and multiplier changes, with the SEC quote, the expected date and whether applied ones landed on time. | Free | `npx skills add danbuildss/keldrin-skills -s dividend-watch` |
+| [`verify-nav`](skills/verify-nav/) | Re-reads keldrin's served NAV rounds from the Chainlink feed on Base with the published CLI and reports match or MISMATCH per round. | Free | `npx skills add danbuildss/keldrin-skills -s verify-nav` |
 
-Planned: `verify-nav`, `stock-pair-adoption`.
+Planned: `stock-pair-adoption`.
 
 ## Install
 
@@ -34,6 +56,7 @@ Without the skills CLI: clone this repo and copy a skill's folder (for example `
 
 - REST: `https://usekeldrin.co/v1/...` (tickers work wherever a contract address goes, e.g. `/v1/assets/NVDA/check`)
 - MCP: `claude mcp add --transport http keldrin https://usekeldrin.co/mcp`
+- CLI: `npx keldrin verify-nav NVDAc`
 - Agent guide: [usekeldrin.co/skill.md](https://usekeldrin.co/skill.md)
 - All products: [usekeldrin.co/products](https://usekeldrin.co/products)
 
@@ -46,5 +69,3 @@ Without the skills CLI: clone this repo and copy a skill's folder (for example `
 ## Licence
 
 [MIT](LICENSE).
-
-Format inspired by the open-source skills catalogue at github.com/monid-ai/skills (MIT). No partnership is implied.
