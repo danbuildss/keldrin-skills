@@ -33,8 +33,8 @@ Copy [`keldrin-card.js`](keldrin-card.js) into your app (one file, no dependenci
 ## Or check on your server
 
 ```js
-const r = await fetch(`https://usekeldrin.co/v1/assets/${pairToken}/check?client=your-launchpad`);
-if (r.status === 404) {
+const r = await fetch(`https://usekeldrin.co/v1/assets/${encodeURIComponent(pairToken)}/check?client=your-launchpad`);
+if (r.status === 404 || r.status === 400) {
   // not a tokenized stock keldrin tracks: no keldrin card
 } else if (!r.ok) {
   // keldrin unavailable: show "not checked", never a pass
@@ -50,10 +50,10 @@ if (r.status === 404) {
 | keldrin says | Show |
 |---|---|
 | `all_checks_passed` | The card, green. Still not a "safe" label. |
-| `review_required` | The card, with the lines to review (for example: market closed, price from the last session). |
+| `review_required` | The card, with the lines to review (for example: US market closed, so the official price may not be updating). |
 | `insufficient_information` | The card, grey. Never call it verified. |
 | `verification_failed` | The card, red. Consider warning the creator before launch. |
-| 404 `UNKNOWN_ASSET` | No card. A token using a stock's name is not the issued token. |
+| 404 `UNKNOWN_ASSET` or 400 `BAD_ADDRESS` | No card. A token using a stock's name is not the issued token. |
 | Timeout or error | "Not checked". Never a pass. |
 
 ## What keldrin is not
