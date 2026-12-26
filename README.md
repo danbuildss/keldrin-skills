@@ -35,6 +35,15 @@ Installable agent skills for [keldrin](https://usekeldrin.co), the verified reco
 
 Planned: `stock-pair-adoption`.
 
+## Starter kits
+
+Templates for adding keldrin to a product in an afternoon: the check to run, when, copy-paste code, a ready-made card and a live example. Pages: [usekeldrin.co/kits](https://usekeldrin.co/kits)
+
+| Kit | For | Folder |
+|---|---|---|
+| Launch Kit | Launchpads: a keldrin check in the launch preview when a token is paired with a tokenized stock | [`kits/launch`](kits/launch/) |
+| Agent Kit | AI agents: MCP setup plus a "check before you act" rule | [`kits/agent`](kits/agent/) |
+
 ## Install
 
 ```bash
